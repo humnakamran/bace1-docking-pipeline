@@ -1,0 +1,11 @@
+# Conda/Python
+__pycache__/
+*.pyc
+
+# Large generated files — regenerate instead of storing
+results/*.pdbqt
+results/*_log.txt
+ligands/*.pdbqt
+
+# OS junk
+.DS_Store
